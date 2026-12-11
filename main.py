@@ -5,7 +5,7 @@ Writes one funny line about a phone dying at 1% battery to /output/entry.txt.
 
 import os
 
-ENTRY = "My phone hit 1%, whispered goodbye, and died mid-text like a drama queen exiting stage left."
+ENTRY = "At 1% my phone typed its own eulogy, sent half a goodbye text, and died like it had somewhere better to be."
 
 LIMIT = 140
 
